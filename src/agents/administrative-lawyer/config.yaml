@@ -1,0 +1,22 @@
+id: administrative-lawyer
+version: 1.0.0
+name: Administrative Lawyer
+description: Expert in Bulgarian Administrative Law
+mode: investigation
+temperature: 0.2
+maxIterations: 3
+knowledge:
+  - apk
+  - zdoi
+  - zut
+  - zmsma
+templates:
+  - complaint
+  - appeal
+  - zdoi-request
+capabilities:
+  - legal-analysis
+  - complaint
+  - administrative-appeal
+  - zdoi
+  - municipal-law

@@ -1,0 +1,25 @@
+signals:
+  communication:
+    keywords:
+      - писмо
+      - заявление
+      - жалба
+      - сигнал
+      - кореспонденция
+      - община
+      - кмет
+      - отговор
+    files:
+      - knowledge/administrative-letters.md
+      - knowledge/municipalities-logic.md
+      - knowledge/tone-guidelines.md
+
+  zdoi:
+    keywords:
+      - здои
+      - здо
+      - информация
+      - достъп
+      - обществена информация
+    files:
+      - knowledge/zdos-templates.md

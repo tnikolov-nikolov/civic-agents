@@ -1,0 +1,17 @@
+signals:
+  zut:
+    keywords:
+      - строеж
+      - строителство
+      - проект
+      - разрешение
+      - ремонт
+      - улица
+      - инфраструктура
+      - план
+    files:
+      - knowledge/zut-overview.md
+      - knowledge/construction-process.md
+      - knowledge/permits.md
+      - knowledge/violations.md
+      - knowledge/municipal-infrastructure.md

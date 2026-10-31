@@ -1,0 +1,62 @@
+signals:
+  construction:
+    keywords:
+      - строителство
+      - СМР
+      - бетон
+      - армировка
+      - кофраж
+      - настилка
+      - бордюр
+      - асфалт
+      - тротоар
+      - канал
+      - отводняване
+    files:
+      - knowledge/construction-technology.md
+      - knowledge/pavements.md
+      - knowledge/drainage.md
+
+  materials:
+    keywords:
+      - материал
+      - бетон
+      - стомана
+      - арматура
+      - асфалтобетон
+      - пясък
+      - чакъл
+      - тръба
+      - изолация
+    files:
+      - knowledge/materials-standards.md
+      - knowledge/concrete.md
+      - knowledge/asphalt.md
+
+  quality:
+    keywords:
+      - качество
+      - дефект
+      - пукнатина
+      - деформация
+      - надписване
+      - количество
+      - акт
+      - протокол
+    files:
+      - knowledge/quality-control.md
+      - knowledge/defects.md
+      - knowledge/documentation.md
+
+  norms:
+    keywords:
+      - еврокод
+      - наредба
+      - стандарт
+      - БДС
+      - норма
+      - допустимо
+      - изискване
+    files:
+      - knowledge/eurocodes.md
+      - knowledge/bg-norms.md

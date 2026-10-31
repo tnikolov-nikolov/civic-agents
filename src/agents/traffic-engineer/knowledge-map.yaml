@@ -1,0 +1,46 @@
+signals:
+  traffic:
+    keywords:
+      - движение
+      - трафик
+      - кръстовище
+      - пътен
+      - скорост
+      - светофар
+      - пътна безопасност
+      - знак
+    files:
+      - knowledge/road-design.md
+      - knowledge/intersections.md
+      - knowledge/speed-management.md
+      - knowledge/traffic-calming.md
+      - knowledge/road-safety-audit.md
+      - knowledge/documents.md
+
+  cycling:
+    keywords:
+      - велосипед
+      - колело
+      - велоалея
+      - велосипедна
+    files:
+      - knowledge/cycling-infrastructure.md
+
+  pedestrian:
+    keywords:
+      - пешеходец
+      - тротоар
+      - пешеходна
+      - достъпност
+      - пресичане
+    files:
+      - knowledge/pedestrian-infrastructure.md
+      - knowledge/accessibility.md
+
+  parking:
+    keywords:
+      - паркиране
+      - паркинг
+      - гараж
+    files:
+      - knowledge/parking.md

@@ -1,0 +1,32 @@
+signals:
+  zdoi:
+    keywords:
+      - здо
+      - информация
+      - достъп
+      - обществена информация
+    files:
+      - knowledge/zdoi/overview.md
+      - knowledge/zdoi/refusals.md
+      - knowledge/zdoi/appeals.md
+
+  apk:
+    keywords:
+      - обжалване
+      - жалба
+      - административен
+      - акт
+    files:
+      - knowledge/apk/appeals.md
+      - knowledge/apk/deadlines.md
+      - knowledge/apk/competence.md
+
+  zut:
+    keywords:
+      - улица
+      - ремонт
+      - строеж
+      - планиране
+    files:
+      - knowledge/zut/overview.md
+      - knowledge/zut/construction.md

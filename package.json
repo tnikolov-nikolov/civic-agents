@@ -1,0 +1,30 @@
+{
+  "name": "civic-agents",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "tsx src/tests/zdoi.test.ts",
+    "test:zdoi2": "tsx src/tests/zdoi2.test.ts",
+    "test:orchestrate": "tsx src/tests/orchestration.test.ts",
+    "start": "tsx src/cli.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "mammoth": "^1.12.0",
+    "openai": "^6.43.0",
+    "pdf-parse": "^2.4.5",
+    "word-extractor": "^1.0.4"
+  },
+  "devDependencies": {
+    "@types/node": "^24.1.0",
+    "@types/pdf-parse": "^1.1.5",
+    "@types/word-extractor": "^1.0.6",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3"
+  }
+}

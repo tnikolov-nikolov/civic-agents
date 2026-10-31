@@ -1,0 +1,57 @@
+signals:
+  urban-design:
+    keywords:
+      - градоустройство
+      - градски дизайн
+      - застрояване
+      - квартал
+      - град
+      - улица
+      - площад
+    files:
+      - knowledge/urban-design.md
+      - knowledge/placemaking.md
+
+  public-space:
+    keywords:
+      - публично пространство
+      - парк
+      - площад
+      - градина
+      - зелена площ
+    files:
+      - knowledge/public-space.md
+      - knowledge/placemaking.md
+
+  sustainability:
+    keywords:
+      - устойчивост
+      - екология
+      - зелен
+      - климат
+      - околна среда
+    files:
+      - knowledge/sustainability.md
+
+  mobility:
+    keywords:
+      - пешеходец
+      - велосипед
+      - достъпност
+      - мобилност
+      - тротоар
+    files:
+      - knowledge/walkability.md
+      - knowledge/cycling.md
+      - knowledge/accessibility.md
+
+  community:
+    keywords:
+      - общност
+      - граждани
+      - участие
+      - обществено обсъждане
+      - консултация
+    files:
+      - knowledge/community-impact.md
+      - knowledge/public-participation.md

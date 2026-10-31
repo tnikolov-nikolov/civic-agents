@@ -1,0 +1,54 @@
+signals:
+  zop-procedure:
+    keywords:
+      - обществена поръчка
+      - поръчка
+      - ЗОП
+      - възложител
+      - оферта
+      - процедура
+      - открита процедура
+      - пряко договаряне
+      - събиране на оферти
+    files:
+      - knowledge/zop-procedures.md
+      - knowledge/procurement-types.md
+
+  contract:
+    keywords:
+      - договор
+      - анекс
+      - изпълнител
+      - подизпълнител
+      - гаранция
+      - неустойка
+      - плащане
+    files:
+      - knowledge/contract-analysis.md
+      - knowledge/contract-amendments.md
+
+  irregularities:
+    keywords:
+      - нередност
+      - нарушение
+      - корупция
+      - свързани лица
+      - конфликт на интереси
+      - единствен кандидат
+      - разделяне
+    files:
+      - knowledge/red-flags.md
+      - knowledge/conflict-of-interest.md
+
+  control:
+    keywords:
+      - АДФИ
+      - КЗК
+      - АОП
+      - одит
+      - проверка
+      - жалба
+      - сигнал
+    files:
+      - knowledge/control-bodies.md
+      - knowledge/complaint-procedures.md

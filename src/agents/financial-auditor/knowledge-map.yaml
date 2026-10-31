@@ -1,0 +1,53 @@
+signals:
+  budget:
+    keywords:
+      - бюджет
+      - планиране
+      - капиталов
+      - разход
+      - приход
+      - субсидия
+      - трансфер
+      - параграф
+      - функция
+    files:
+      - knowledge/budget-planning.md
+      - knowledge/municipal-budget.md
+
+  expenditure:
+    keywords:
+      - плащане
+      - фактура
+      - разход
+      - стойност
+      - цена
+      - сума
+      - надписване
+      - завишаване
+    files:
+      - knowledge/expenditure-analysis.md
+      - knowledge/cost-benchmarks.md
+
+  audit:
+    keywords:
+      - одит
+      - АДФИ
+      - Сметна палата
+      - проверка
+      - финансова корекция
+      - нередност
+      - нецелево
+    files:
+      - knowledge/audit-methodology.md
+      - knowledge/control-bodies.md
+
+  reporting:
+    keywords:
+      - отчет
+      - отчитане
+      - баланс
+      - прозрачност
+      - публичност
+    files:
+      - knowledge/financial-reporting.md
+      - knowledge/transparency.md
